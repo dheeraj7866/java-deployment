@@ -1,18 +1,17 @@
 version: "3.9"
 services:
-    java:
-        build: ./java-app
-        container_name: java-app
-        environment:
-          - PORT=8080
-        ports:
-          - "8080:8080"
+  java:
+    build: ./java-app
+    container_name: java-app
+    environment:
+      - PORT=8090
+    ports:
+      - "8090:8090"
 
-
-    python:
-        build: ./python-app
-        container_name: python-app
-        environment:
-          - PORT=5000
-        ports:
-          - "5000:5000"
+  python:
+    build: ./python-app
+    container_name: python-app
+    environment:
+      - PORT=5000
+    ports:
+      - "5000:5000"

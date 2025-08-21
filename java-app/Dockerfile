@@ -10,8 +10,8 @@ cp target/java-app-1.0.0.jar /app/app.jar
 
 # ===== Runtime stage =====
 FROM eclipse-temurin:17-jre
-ENV PORT=8080
+ENV PORT=8090
 WORKDIR /app
 COPY --from=build /app/app.jar ./app.jar
-EXPOSE 8080
+EXPOSE 8090
 CMD ["java","-jar","app.jar"]
